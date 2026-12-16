@@ -4,6 +4,14 @@
 
 </div>
 
+<p align="center">
+  [![CI](https://github.com/cokovali10-sketch/GoVault/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/cokovali10-sketch/GoVault/actions/workflows/ci.yml)
+  [![Go](https://img.shields.io/badge/Go-1.22-00ADD8?logo=go&logoColor=white)](go.mod)
+  [![Tests](https://img.shields.io/badge/tests-14%20passing-brightgreen)](vault/vault_test.go)
+  [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+  [![Security](https://img.shields.io/badge/Security-Policy-blue)](SECURITY.md)
+</p>
+
 # GoVault
 
 Encrypted local storage for configs and secrets with AES-256-GCM encryption.
